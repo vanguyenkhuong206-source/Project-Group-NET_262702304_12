@@ -22,7 +22,7 @@ public class DatabaseConnection {
     static {
         try {
             Properties p = new Properties();
-            p.load(new FileInputStream("config.properties"));
+            p.load(new FileInputStream("Code/src/config.properties"));
             String host = p.getProperty("db.host", "localhost");
             String port = p.getProperty("db.port", "1433");
             String name = p.getProperty("db.name", "ltm_db");
