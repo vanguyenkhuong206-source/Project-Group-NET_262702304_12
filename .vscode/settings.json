@@ -1,0 +1,13 @@
+{
+    "java.project.sourcePaths": [
+        "model",
+        "Logging",
+        "Database",
+        "Server",
+        "Client",
+        "UI"
+    ],
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ]
+}
